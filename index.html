@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Della Tommasa | Testeur logiciel QA junior</title>
+  <meta name="description" content="Portfolio de Prénom NOM, Testeur logiciel QA junior, en recherche de stage.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#accueil" class="logo">F. Della Tommasa</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle" aria-label="Changer de thème">&#9790;</button></li>
+      </ul>
+    </nav>
+  </header>  
+
+<main>
+  <!-- ===== ACCUEIL ===== -->
+  <section id="accueil" class="hero container">
+    <img src="assets/img/photo.jpg" alt="Photo de Florian" class="hero-photo">
+    <div>
+      <p class="hero-hello">Bonjour, je suis</p>
+      <h1>Florian Della Tommasa</h1>
+      <p class="hero-title">Testeur logiciel QA junior</p>
+      <p class="badge">ISTQB CTFL v4.0 en préparation</p>
+      <p>Phrase d'accroche : ce que j'ai fait et ce que je cherche.</p>
+      <div class="hero-buttons">
+        <a href="#parcours" class="btn">Mon parcours</a>
+        <a href="assets/CV_Prénom_NOM.pdf" class="btn btn-outline" download>Télécharger mon CV</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== À PROPOS ===== -->
+  <section id="apropos" class="container">
+    <h2>Qui suis-je ?</h2>
+    <p>3 à 5 phrases : mon parcours, ma reconversion, ma motivation, ce que j'apporte.</p>
+    <div class="card highlight">
+      <h3>Je recherche</h3>
+      <p>Un <strong>stage</strong> en test logiciel du <strong>11 janvier</strong> au
+        <strong>5 mars 2027</strong>, à Paris (75) / Benodet (29) ou en télétravail.</p>
+    </div>
+  </section>
+
+  <!-- ===== COMPÉTENCES ===== -->
+  <section id="competences" class="container">
+    <h2>Compétences</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Test et QA</h3>
+        <ul>
+          <li>Tests fonctionnels et de non-régression</li>
+          <li>Tests d'API</li>
+          <li>Cas de test et rapports d'anomalies</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Méthodes</h3>
+        <ul>
+          <li>Agile / Scrum</li>
+          <li>Git</li>
+          <li>Documentation et traçabilité</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Savoir-être</h3>
+        <ul>
+          <li>Rigueur</li>
+          <li>Curiosité</li>
+          <li>Esprit d'équipe</li>
+        </ul>
+      </article>
+    </div>
+    <h3 class="subtitle">Outils</h3>
+    <div class="tools">
+      <div class="tool"><i class="devicon-selenium-original colored"></i><span>Selenium</span><small>En formation</small></div>
+      <div class="tool"><i class="devicon-postman-plain colored"></i><span>Postman</span><small>Pratiqué</small></div>
+      <div class="tool"><i class="devicon-jira-plain colored"></i><span>Jira / Xray</span><small>En formation</small></div>
+      <div class="tool"><i class="devicon-python-plain colored"></i><span>Python</span><small>Certification en cours</small></div>
+      <div class="tool"><i class="devicon-git-plain colored"></i><span>Git</span><small>Certification en cours</small></div>
+      <div class="tool"><span class="letter">S</span><span>Squash TM</span><small>Pratiqué</small></div>
+    </div>
+  </section>
+
+  <!-- ===== PARCOURS ===== -->
+  <section id="parcours" class="container">
+    <h2>Parcours</h2>
+    <h3 class="subtitle">Formations</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="date">2026 – 2027</span>
+        <h4>Titre professionnel Testeur logiciel</h4>
+        <p>ENI École Informatique · ISTQB CTFL en préparation</p>
+      </div>
+      <!-- copie un bloc timeline-item par formation -->
+    </div>
+    <h3 class="subtitle">Expériences</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="date">2019 – 2025</span>
+        <h4>mon poste — mon entreprise</h4>
+        <ul>
+          <li>Mission 1, avec un résultat chiffré</li>
+          <li>Mission 2</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETS ===== -->
+  <section id="projets" class="container">
+    <h2>Projets</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Plan de test d'un site</h3>
+        <p>Ce que j'ai fait, avec quels outils, quel résultat.</p>
+        <p class="tags"><span>Squash TM</span><span>Tests fonctionnels</span></p>
+        <a href="https://github.com/prenom-nom/plan-de-test-saucedemo" target="_blank"rel="noopener">Voir sur GitHub →</a>
+      </article>
+      <!-- copie une carte par projet -->
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p>Une question, une offre de stage ? Écrivez-moi.</p>
+    <div class="grid">
+      <a class="card contact-card" href="mailto:florian.dellatommasa@gmail.com">E￾mail<br><small>florian.dellatommasa@gmail.com</small></a>
+      <a class="card contact-card" href="https://www.linkedin.com/in/florian-dellatommasa/"target="_blank" rel="noopener">LinkedIn<br><small>Florian Della Tommasa</small></a>
+      <a class="card contact-card" href="https://github.com/florian-dellatommasa"target="_blank" rel="noopener">GitHub<br><small>@florian-dellatommasa</small></a>
+      <div class="card contact-card">Localisation<br><small>Paris (75) · Benodet (29) ·mobile · télétravail</small></div>
+    </div>
+  </section>
+</main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Florian Della Tommasa · Site en construction, mis àjour régulièrement</p>
+    <a href="#accueil" class="back-to-top">Retour en haut ↑</a>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
