@@ -1,0 +1,141 @@
+/* ===== 1. Variables : change ici les couleurs ===== */
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --accent: #2563eb;        /* couleur principale */
+  --accent-soft: #dbeafe;
+  --border: #e2e8f0;
+  --radius: 12px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Mode sombre (activé par le JavaScript) */
+body.dark {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent-soft: #1e3a8a;
+  --border: #334155;
+}
+
+/* ===== 2. Bases ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background .3s, color .3s;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { padding-left: 1.2rem; }
+.container { max-width: 1000px; margin: 0 auto; padding: 4rem 1.5rem; }
+h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+h2::after {
+  content: ""; display: block; width: 60px; height: 4px;
+  background: var(--accent); border-radius: 2px; margin-top: .5rem;
+}
+.subtitle { margin: 2rem 0 1rem; color: var(--muted); }
+
+/* ===== 3. Menu ===== */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; }
+.logo { font-weight: 700; font-size: 1.2rem; color: var(--text); }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; align-items: center; padding: 0; }
+.nav-links a { color: var(--text); }
+.nav-toggle, #theme-toggle {
+  background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--text);
+}
+.nav-toggle { display: none; }
+
+/* ===== 4. Accueil ===== */
+.hero { display: flex; align-items: center; gap: 3rem; min-height: 80vh; }
+.hero-photo {
+  width: 220px; height: 220px; border-radius: 50%; object-fit: cover;
+  border: 6px solid var(--accent-soft);
+}
+.hero h1 { font-size: 2.8rem; line-height: 1.1; }
+.hero-hello { color: var(--muted); }
+.hero-title { font-size: 1.4rem; color: var(--accent); font-weight: 600; }
+.badge {
+  display: inline-block; margin: .8rem 0; padding: .3rem .8rem;
+  background: var(--accent-soft); border-radius: 999px; font-size: .9rem;
+}
+.hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.btn {
+  padding: .7rem 1.4rem; border-radius: var(--radius); font-weight: 600;
+  background: var(--accent); color: #fff; border: 2px solid var(--accent);
+}
+.btn:hover { text-decoration: none; opacity: .9; }
+.btn-outline { background: transparent; color: var(--accent); }
+
+/* ===== 5. Cartes et grilles ===== */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.5rem;
+  transition: transform .2s, box-shadow .2s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,.08); }
+.card h3 { margin-bottom: .8rem; }
+.highlight { border-left: 5px solid var(--accent); margin-top: 1.5rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.tags span {
+  background: var(--accent-soft); padding: .2rem .6rem; border-radius: 6px; font-size: .8rem;
+}
+.contact-card { color: var(--text); font-weight: 600; text-align: center; }
+.contact-card small { color: var(--muted); font-weight: 400; }
+
+/* ===== 6. Outils ===== */
+.tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 1rem; }
+.tool {
+  display: flex; flex-direction: column; align-items: center; gap: .3rem;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1rem; text-align: center;
+}
+.tool i { font-size: 2.5rem; }
+.tool small { color: var(--muted); }
+.letter {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: 1.2rem;
+}
+
+/* ===== 7. Frise du parcours ===== */
+.timeline { border-left: 3px solid var(--accent-soft); padding-left: 1.5rem; }
+.timeline-item { position: relative; margin-bottom: 2rem; }
+.timeline-item::before {
+  content: ""; position: absolute; left: calc(-1.5rem - 9px); top: .4rem;
+  width: 15px; height: 15px; border-radius: 50%; background: var(--accent);
+}
+.date { font-size: .85rem; color: var(--accent); font-weight: 600; }
+
+/* ===== 8. Pied de page ===== */
+.site-footer {
+  text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--muted);
+}
+
+/* ===== 9. Apparition au défilement (voir JavaScript) ===== */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s, transform .6s; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ===== 10. Téléphone ===== */
+@media (max-width: 768px) {
+  .hero { flex-direction: column; text-align: center; padding-top: 2rem; }
+  .hero-buttons { justify-content: center; }
+  .hero h1 { font-size: 2.2rem; }
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; background: var(--surface); padding: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-links.open { display: flex; }
+}
